@@ -60,3 +60,8 @@ button {
     border-radius: 20px;
     cursor: pointer;
 }
+.github-link {
+color: cyan;
+margin-top: 15px;
+font-size: 13px;
+}
